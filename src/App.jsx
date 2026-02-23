@@ -98,8 +98,8 @@ export default function App() {
               }}
             >
               <Typography variant="h5">Graciella Pastoral</Typography>
-              <Typography variant="h5">IT-3A</Typography>
               <Typography variant="h5">C-PEITEL3</Typography>
+              <Typography variant="h5">IT-3A</Typography>
             </Paper>
           </Box>
 
